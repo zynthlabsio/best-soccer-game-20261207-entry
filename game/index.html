@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="EMBER DERBY — 5-a-side cup soccer at Pier 9 Harbour Bowl. Harbourlight climbs the Ember Cup: Cinder, Voss, Pale Gate.">
+<title>EMBER DERBY — 5-a-side cup soccer at Pier 9 Harbour Bowl</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-phase="title">
+<header class="topbar">
+  <div class="brand">EMBER DERBY <span>· PIER 9 HARBOUR BOWL</span></div>
+  <div class="match-center">
+    <span id="round-label">QUARTER-FINAL · EMBER CUP</span>
+    <span class="scoreline"><b id="score-home">0</b> – <b id="score-away">0</b></span>
+    <span id="clock" class="clock">00:00</span>
+  </div>
+  <div class="club">HARBOURLIGHT <span id="opp-label">CINDER ATHLETIC</span></div>
+</header>
+<main class="cockpit">
+  <aside class="panel left">
+    <section>
+      <h2>CUP LADDER</h2>
+      <div id="ladder"></div>
+    </section>
+    <section>
+      <h2>MATCH GOALS</h2>
+      <div id="match-goals"></div>
+    </section>
+    <section>
+      <h2>SQUAD</h2>
+      <div id="squad"></div>
+    </section>
+  </aside>
+  <div class="stage">
+    <canvas id="pitch" width="880" height="560"></canvas>
+  </div>
+  <aside class="panel right">
+    <section>
+      <h2>MATCH STATS</h2>
+      <div id="match-stats"></div>
+    </section>
+    <section>
+      <h2>POSSESSION</h2>
+      <div class="poss-bar"><div id="poss-fill"></div></div>
+      <div id="poss-label" class="poss-label">Possession 50% – 50%</div>
+    </section>
+    <section>
+      <h2>MOMENTUM</h2>
+      <div class="mom-bar"><div id="momentum-marker"></div></div>
+    </section>
+    <section>
+      <h2>THE CALL</h2>
+      <div id="the-call" class="call"></div>
+    </section>
+  </aside>
+</main>
+<footer class="bottombar">
+  <div id="ticker" class="ticker">—</div>
+  <div class="hints">WASD move · SPACE hold to shoot · X pass / tackle · SHIFT sprint · P pause · M mute</div>
+  <button id="action-button" type="button">KICK OFF</button>
+</footer>
+<script src="js/audio.js"></script>
+<script src="js/input.js"></script>
+<script src="js/players.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/render.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
